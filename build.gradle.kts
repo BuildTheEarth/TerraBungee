@@ -23,15 +23,15 @@ subprojects {
 
     extra["tbVersion"] = tbVersion
     extra["snakeYamlVersion"] = "2.7"
-    extra["websocketVersion"] = "1.6.0"
+    extra["websocketVersion"] = "1.6.1"
     extra["husbyVersion"] = "9298199ab9"
     extra["lombokVersion"] = lombokVersion
     extra["guavaVersion"] = "33.8.0-jre"
     extra["gsonVersion"] = "2.15.0"
     extra["commonsVersion"] = "2.22.0"
     extra["jlineVersion"] = "4.7.1"
-    extra["logbackVersion"] = "1.6.8"
-    extra["jdaVersion"] = "6.7.0"
+    extra["logbackVersion"] = "1.6.10"
+    extra["jdaVersion"] = "6.8.0"
     extra["hikariVersion"] = "7.1.0"
     extra["apacheHttpVersion"] = "4.5.14"
     extra["jspecifyVersion"] = "1.0.1"
